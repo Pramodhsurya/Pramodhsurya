@@ -1,6 +1,6 @@
 # Hi, I'm Surya 👋
 
-📍 Virginia, USA &nbsp;·&nbsp; 🛠️ Data Engineering Lead, Big Data & Distributed Systems &nbsp;·&nbsp; 🤖 Building dev tools around AI coding agents
+📍 New Jersey, USA &nbsp;·&nbsp; 🛠️ Data Engineering Lead, Big Data & Distributed Systems &nbsp;·&nbsp; 🤖 Building dev tools around AI coding agents
 
 By day I design and run large-scale distributed data pipelines — streaming and batch, on Kubernetes, in the cloud. Outside of that I build my own tools, most recently a desktop IDE for working across many remote machines at once.
 
